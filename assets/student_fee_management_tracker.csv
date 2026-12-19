@@ -1,0 +1,9 @@
+student_name,monthly_fee,amount_paid,balance,status
+Student 01,1500,1500,0,PAID
+Student 02,1500,1000,500,PARTIAL
+Student 03,1200,0,1200,DUE
+Student 04,1000,1000,0,PAID
+Student 05,1500,1500,0,PAID
+Student 06,1500,1000,500,PARTIAL
+Student 07,1200,600,600,PARTIAL
+Student 08,1000,0,1000,DUE
