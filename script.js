@@ -36,12 +36,20 @@
   document.querySelectorAll("[data-service]").forEach((link) => {
     link.addEventListener("click", () => {
       const select = document.querySelector("#visitor-service");
-      if (!select) return;
+      const messageField = document.querySelector("#visitor-message");
       const value = link.dataset.service;
-      const match = Array.from(select.options).find((option) =>
-        option.textContent.toLowerCase() === value.toLowerCase()
-      );
-      if (match) select.value = match.value;
+
+      if (select) {
+        const match = Array.from(select.options).find((option) =>
+          option.textContent.toLowerCase() === value.toLowerCase()
+        );
+        if (match) select.value = match.value;
+      }
+
+      // Package buttons prefill a useful project brief; visitors can edit it.
+      if (messageField && link.dataset.message) {
+        messageField.value = link.dataset.message;
+      }
     });
   });
 
