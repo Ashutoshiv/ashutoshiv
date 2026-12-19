@@ -1,89 +1,271 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sunny | Developer</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#11101a">
+  <meta name="description" content="Sunny Kumar — remote Excel, Python, Linux and basic web development assistance for students, freelancers and small businesses.">
+  <meta property="og:title" content="Sunny Kumar | Practical Digital Support">
+  <meta property="og:description" content="Excel spreadsheets, small Python automations, basic Linux assistance and responsive websites.">
+  <meta property="og:type" content="website">
+  <title>Sunny Kumar | Practical Digital Support</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-    <header>
-        <h1>Hi, I'm Sunny 👋</h1>
-        <p>BCA Student | Developer | Linux & AI Enthusiast</p>
-    </header>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#home" aria-label="Sunny Kumar home">
+        <span class="brand-mark">SK<span>.</span></span>
+        <span class="brand-name">Sunny Kumar<small>Digital Support</small></span>
+      </a>
 
-    <main>
+      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="site-nav">
+        <span></span><span></span>
+      </button>
 
-        <section>
-            <h2>About Me</h2>
-            <p>
-                I am a BCA student interested in programming, Linux,
-                artificial intelligence, and modern technology.
-                I use Arch Linux BTW.
-            </p>
-        </section>
+      <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+        <a href="#services">Services</a>
+        <a href="#work">Work samples</a>
+        <a href="#about">About</a>
+        <a class="nav-cta" href="#contact">Let's talk <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
 
-        <section>
-            <h2>Skills</h2>
+  <main id="main">
+    <section class="hero section" id="home">
+      <div class="hero-glow glow-one"></div>
+      <div class="hero-glow glow-two"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="status-dot"></span> AVAILABLE FOR REMOTE PROJECTS</div>
+          <h1>Practical digital help.<br><span class="gradient-text">Clear, reliable work.</span></h1>
+          <p class="hero-lead">I’m Sunny, a BCA student providing approachable tech support for people and small businesses — from organized spreadsheets to simple automation and responsive websites.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#contact">Discuss a project <span aria-hidden="true">↗</span></a>
+            <a class="button button-quiet" href="#work">Explore work samples <span aria-hidden="true">↓</span></a>
+          </div>
+          <div class="hero-meta">
+            <span><i class="meta-icon">⌖</i> Patna, India · Remote</span>
+            <span><i class="meta-icon">◷</i> 3–4 hours/day</span>
+            <span><i class="meta-icon">文</i> Hindi & English</span>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-label="Illustration of a digital workspace">
+          <div class="visual-orbit orbit-a"></div>
+          <div class="visual-orbit orbit-b"></div>
+          <div class="code-window">
+            <div class="window-top"><div class="window-dots"><b></b><b></b><b></b></div><span>workbench / overview</span><span class="window-lock">●</span></div>
+            <div class="window-content">
+              <div class="terminal-label">A FEW THINGS I CAN HELP WITH</div>
+              <div class="terminal-line"><span class="line-no">01</span><span class="syntax-purple">excel</span><span class="syntax-muted">.</span><span class="syntax-green">organize</span><span class="syntax-muted">(</span><span class="syntax-yellow">"your data"</span><span class="syntax-muted">)</span></div>
+              <div class="terminal-line"><span class="line-no">02</span><span class="syntax-purple">python</span><span class="syntax-muted">.</span><span class="syntax-green">automate</span><span class="syntax-muted">(</span><span class="syntax-yellow">"repetitive tasks"</span><span class="syntax-muted">)</span></div>
+              <div class="terminal-line"><span class="line-no">03</span><span class="syntax-purple">linux</span><span class="syntax-muted">.</span><span class="syntax-green">troubleshoot</span><span class="syntax-muted">(</span><span class="syntax-yellow">"the basics"</span><span class="syntax-muted">)</span></div>
+              <div class="terminal-line"><span class="line-no">04</span><span class="syntax-purple">web</span><span class="syntax-muted">.</span><span class="syntax-green">build</span><span class="syntax-muted">(</span><span class="syntax-yellow">"a clean landing page"</span><span class="syntax-muted">)</span></div>
+              <div class="terminal-cursor"><span>›</span> <i></i></div>
+            </div>
+            <div class="window-footer"><span>FOCUSED ON SMALL, USEFUL SOLUTIONS</span><span class="footer-indicator">● ONLINE</span></div>
+          </div>
+          <div class="floating-chip chip-excel"><span class="chip-icon excel-icon">▦</span> Excel <small>Spreadsheets</small></div>
+          <div class="floating-chip chip-python"><span class="chip-icon python-icon">⌘</span> Python <small>Automation</small></div>
+          <div class="floating-chip chip-linux"><span class="chip-icon linux-icon">⌁</span> Linux <small>Support</small></div>
+        </div>
+      </div>
+      <div class="container hero-bottom">
+        <span>SKILLS I USE</span>
+        <div class="skill-strip"><b>EXCEL & SHEETS</b><i></i><b>PYTHON</b><i></i><b>LINUX</b><i></i><b>HTML · CSS · JS</b><i></i><b>GIT & GITHUB</b></div>
+      </div>
+    </section>
+
+    <section class="section services-section" id="services">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <div class="eyebrow">WHAT I CAN HELP WITH</div>
+            <h2>Useful services,<br><span class="muted-heading">without the complexity.</span></h2>
+          </div>
+          <p class="section-intro">Small, clearly scoped tasks are a good place to start. Tell me what you need, and I’ll confirm the deliverables, timeline and price before work begins.</p>
+        </div>
+
+        <div class="service-grid">
+          <article class="service-card service-featured">
+            <div class="card-top"><span class="service-icon icon-excel">▦</span><span class="card-index">01 / SPREADSHEETS</span></div>
+            <h3>Excel & Google Sheets</h3>
+            <p>Turn scattered information into clean, useful spreadsheets that are easier to maintain and understand.</p>
             <ul>
-                <li>Python</li>
-                <li>C</li>
-                <li>HTML</li>
-                <li>Git & GitHub</li>
-                <li>Linux</li>
-                <li>AI & Technology</li>
+              <li>Data cleanup and formatting</li>
+              <li>Fee, attendance and inventory trackers</li>
+              <li>Formulas, summaries and simple dashboards</li>
             </ul>
-        </section>
+            <a class="text-link" href="#contact" data-service="Excel & Google Sheets">Discuss spreadsheet work <span>↗</span></a>
+          </article>
 
-        <section>
-            <h2>Interests</h2>
+          <article class="service-card">
+            <div class="card-top"><span class="service-icon icon-python">⌘</span><span class="card-index">02 / AUTOMATION</span></div>
+            <h3>Python Basics</h3>
+            <p>Simple scripts for repetitive file and data tasks, with readable code and basic usage instructions.</p>
             <ul>
-                <li>Programming</li>
-                <li>Artificial Intelligence</li>
-                <li>Linux</li>
-                <li>Technology</li>
-                <li>Design & Content Creation</li>
+              <li>CSV cleanup and duplicate checks</li>
+              <li>Batch file renaming and organization</li>
+              <li>Small, clearly defined automation tasks</li>
             </ul>
-        </section>
+            <a class="text-link" href="#contact" data-service="Python automation">Discuss Python work <span>↗</span></a>
+          </article>
 
-        <section>
-            <h2>Goals</h2>
-            <p>
-                My goal is to build strong technical skills, work in the IT
-                field, develop useful software and AI projects, and eventually
-                build my own technology-focused startup.
-            </p>
-        </section>
+          <article class="service-card">
+            <div class="card-top"><span class="service-icon icon-linux">⌁</span><span class="card-index">03 / SYSTEMS</span></div>
+            <h3>Linux Assistance</h3>
+            <p>Beginner-friendly help with everyday Linux tasks, explained in clear steps before changes are made.</p>
+            <ul>
+              <li>Command-line and file management</li>
+              <li>Basic application and package troubleshooting</li>
+              <li>Setup guidance and simple documentation</li>
+            </ul>
+            <a class="text-link" href="#contact" data-service="Linux assistance">Discuss Linux help <span>↗</span></a>
+          </article>
 
-        <section>
-            <h2>Projects</h2>
+          <article class="service-card">
+            <div class="card-top"><span class="service-icon icon-web">⌗</span><span class="card-index">04 / WEB</span></div>
+            <h3>Basic Web Development</h3>
+            <p>Simple, responsive pages that help a person, tutor or small business present information online.</p>
+            <ul>
+              <li>One-page business and personal sites</li>
+              <li>HTML, CSS and basic JavaScript</li>
+              <li>Mobile-friendly layouts and content updates</li>
+            </ul>
+            <a class="text-link" href="#contact" data-service="Basic web development">Discuss a website <span>↗</span></a>
+          </article>
+        </div>
+        <p class="scope-note"><span>↳</span> I’m an entry-level independent service provider. I’ll only accept work that matches my current skills and will be upfront about scope and limitations.</p>
+      </div>
+    </section>
 
-            <article>
-                <h3>Linux Development Environment</h3>
-                <p>
-                    A customized Arch Linux development environment focused
-                    on programming, productivity, and modern developer tools.
-                </p>
-            </article>
+    <section class="section work-section" id="work">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <div class="eyebrow">SELECTED WORK</div>
+            <h2>A sample of <span class="muted-heading">how I work.</span></h2>
+          </div>
+          <p class="section-intro">I’m building my portfolio through practical demonstrations. Here is a working spreadsheet sample you can inspect.</p>
+        </div>
 
-            <article>
-                <h3>Personal Portfolio</h3>
-                <p>
-                    A personal portfolio website built with HTML and
-                    maintained using Git and GitHub.
-                </p>
-            </article>
+        <article class="project-card">
+          <div class="project-preview">
+            <div class="sheet-top"><span class="sheet-dot"></span> STUDENT FEE MANAGEMENT <span class="sheet-tag">CSV</span></div>
+            <div class="sheet-summary">
+              <div><small>STUDENTS</small><strong>08</strong></div>
+              <div><small>COLLECTED</small><strong>₹6,600</strong></div>
+              <div><small>OUTSTANDING</small><strong>₹3,800</strong></div>
+            </div>
+            <div class="sheet-table">
+              <div class="sheet-row sheet-head"><span>STUDENT</span><span>FEE</span><span>PAID</span><span>STATUS</span></div>
+              <div class="sheet-row"><span>Student 01</span><span>₹1,500</span><span>₹1,500</span><em class="paid">PAID</em></div>
+              <div class="sheet-row"><span>Student 02</span><span>₹1,500</span><span>₹1,000</span><em class="pending">PARTIAL</em></div>
+              <div class="sheet-row"><span>Student 03</span><span>₹1,200</span><span>₹0</span><em class="due">DUE</em></div>
+              <div class="sheet-row"><span>Student 04</span><span>₹1,000</span><span>₹1,000</span><em class="paid">PAID</em></div>
+            </div>
+            <div class="sheet-bottom"><span>FORMULAS · STATUS TRACKING · DASHBOARD</span><span>↗</span></div>
+          </div>
+          <div class="project-info">
+            <div class="project-kicker">SPREADSHEET DEMONSTRATION · SAMPLE DATA</div>
+            <h3>Student Fee Management Tracker</h3>
+            <p>A fictional sample dataset showing how student fees, payments and outstanding balances can be organized in a spreadsheet.</p>
+            <div class="project-tags"><span>Excel</span><span>Formulas</span><span>Data organization</span></div>
+            <a class="button button-primary" href="assets/student_fee_management_tracker.csv" download>Download sample dataset (CSV) <span aria-hidden="true">↓</span></a>
+            <p class="sample-note">All student names and figures in this demonstration are fictional.</p>
+          </div>
+        </article>
 
-            <article>
-                <h3>Python Projects</h3>
-                <p>
-                    Practical Python projects built while developing
-                    programming fundamentals.
-                </p>
-            </article>
-        </section>
+        <div class="coming-grid">
+          <div class="coming-card"><span class="coming-number">NEXT / 01</span><b>Python CSV Cleaner</b><small>Portfolio demonstration in progress</small></div>
+          <div class="coming-card"><span class="coming-number">NEXT / 02</span><b>Responsive Landing Page</b><small>Portfolio demonstration in progress</small></div>
+        </div>
+      </div>
+    </section>
 
-    </main>
+    <section class="section about-section" id="about">
+      <div class="container about-grid">
+        <div>
+          <div class="eyebrow">A LITTLE ABOUT ME</div>
+          <h2>Learning by building.<br><span class="muted-heading">Working with care.</span></h2>
+          <p class="about-lead">I’m Sunny Kumar, a Bachelor of Computer Applications student based in Patna, India. I enjoy practical problem-solving with spreadsheets, Python and Linux, and I’m developing my web skills through hands-on projects.</p>
+          <p class="about-copy">I’m currently looking for small remote projects where I can deliver useful work, communicate clearly and grow through real requirements. I prefer agreeing on the scope first and keeping clients informed throughout.</p>
+          <a class="text-link" href="https://github.com/ashutoshiv" target="_blank" rel="noopener noreferrer">View my GitHub profile <span>↗</span></a>
+        </div>
+        <div class="about-panel">
+          <div class="about-panel-title">QUICK PROFILE <span>●</span></div>
+          <div class="profile-row"><span>EDUCATION</span><b>BCA · 2025–2028 expected</b></div>
+          <div class="profile-row"><span>LOCATION</span><b>Patna, Bihar, India</b></div>
+          <div class="profile-row"><span>WORK MODE</span><b>Remote projects</b></div>
+          <div class="profile-row"><span>AVAILABILITY</span><b>3–4 hours per day</b></div>
+          <div class="profile-row"><span>LANGUAGES</span><b>Hindi & English</b></div>
+          <div class="profile-row"><span>FOCUS</span><b>Excel · Python · Linux · Web</b></div>
+          <div class="about-callout"><span>“</span><p>Clear communication, sensible scope and work you can actually use.</p></div>
+        </div>
+      </div>
+    </section>
 
+    <section class="section process-section">
+      <div class="container">
+        <div class="eyebrow">HOW WE CAN WORK TOGETHER</div>
+        <h2>A straightforward <span class="muted-heading">process.</span></h2>
+        <div class="process-grid">
+          <div class="process-step"><span>01</span><h3>Share the task</h3><p>Tell me what you want to improve, organize or build.</p></div>
+          <div class="process-step"><span>02</span><h3>Agree on scope</h3><p>We confirm the deliverables, price and expected timeline before starting.</p></div>
+          <div class="process-step"><span>03</span><h3>Review the work</h3><p>I share a preview so we can check that it meets the agreed requirements.</p></div>
+          <div class="process-step"><span>04</span><h3>Receive the files</h3><p>You receive the agreed files and concise instructions for using them.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="container contact-card">
+        <div class="contact-copy">
+          <div class="eyebrow"><span class="status-dot"></span> HAVE A SMALL TASK IN MIND?</div>
+          <h2>Let’s make something<br><span class="gradient-text">useful together.</span></h2>
+          <p>Tell me what you need help with. I’ll reply to discuss whether it’s a good fit, the scope and a fair price.</p>
+          <div class="contact-details">
+            <a href="mailto:ashutoshiv99@gmail.com">ashutoshiv99@gmail.com <span>↗</span></a>
+            <button class="copy-email" type="button" data-copy="ashutoshiv99@gmail.com">Copy email</button>
+          </div>
+          <p class="contact-location">Based in Patna, India · Working remotely · Hindi & English</p>
+        </div>
+        <form class="contact-form" id="contact-form">
+          <label for="visitor-name">Your name</label>
+          <input id="visitor-name" name="name" type="text" placeholder="How should I address you?" required maxlength="80">
+          <label for="visitor-email">Your email</label>
+          <input id="visitor-email" name="email" type="email" placeholder="you@example.com" required maxlength="120">
+          <label for="visitor-service">What do you need?</label>
+          <select id="visitor-service" name="service" required>
+            <option value="" selected disabled>Choose a service</option>
+            <option>Excel & Google Sheets</option>
+            <option>Python automation</option>
+            <option>Linux assistance</option>
+            <option>Basic web development</option>
+            <option>Not sure yet</option>
+          </select>
+          <label for="visitor-message">A few details</label>
+          <textarea id="visitor-message" name="message" rows="4" placeholder="Briefly describe the task, deadline and any requirements." required maxlength="1500"></textarea>
+          <button class="button button-primary submit-button" type="submit">Prepare email <span aria-hidden="true">↗</span></button>
+          <p class="form-note">This form opens your email app with a drafted message. It does not send or store your information on this website.</p>
+          <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand footer-brand" href="#home"><span class="brand-mark">SK<span>.</span></span><span class="brand-name">Sunny Kumar<small>Digital Support</small></span></a>
+      <p>Built with care · © <span id="year"></span> Sunny Kumar</p>
+      <div class="footer-links"><a href="https://github.com/ashutoshiv" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="mailto:ashutoshiv99@gmail.com">Email ↗</a></div>
+    </div>
+  </footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
 </body>
 </html>
