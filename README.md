@@ -41,3 +41,15 @@ Expected project-site URL: https://ashutoshiv.github.io/ashutoshiv/
 ## Accuracy and privacy
 
 This portfolio describes Sunny as an entry-level independent service provider and does not claim paid client experience or certifications. The sample data is fictional. A phone number is intentionally not published. The contact form has no backend: it opens a prefilled email draft and does not store or transmit form submissions itself.
+
+
+## Starter service pricing
+
+The portfolio displays introductory INR prices:
+- Spreadsheet cleanup: from ₹399 (one sheet, up to 500 rows)
+- Fee / attendance tracker: from ₹599 (one tracker sheet)
+- Small Python helper: from ₹499 (one clearly scoped task)
+- Guided Linux help: ₹299 per 30-minute session
+- One-page website: from ₹1,499 (up to five sections)
+
+These are starter rates, not unconditional fixed quotes. Confirm file complexity, content readiness, deliverables and final price before accepting work. Domains, hosting and paid third-party services are excluded unless agreed separately.
