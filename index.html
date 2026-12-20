@@ -225,7 +225,7 @@
             <div class="eyebrow">SELECTED WORK</div>
             <h2>A sample of <span class="muted-heading">how I work.</span></h2>
           </div>
-          <p class="section-intro">I’m building my portfolio through practical demonstrations. Here is a working spreadsheet sample you can inspect.</p>
+          <p class="section-intro">Here are two practical demonstrations you can download and inspect: a sample fee-tracking dataset and a tested Python CSV-cleaning tool.</p>
         </div>
 
         <article class="project-card">
@@ -255,8 +255,45 @@
           </div>
         </article>
 
+        <article class="project-card csv-project-card">
+          <div class="csv-preview" aria-hidden="true">
+            <div class="csv-preview-top">
+              <div class="csv-window-dots"><i></i><i></i><i></i></div>
+              <span>python_csv_cleaner / tests</span>
+              <strong class="csv-pass">PASS</strong>
+            </div>
+            <div class="csv-command"><span>$</span> python -m unittest discover -s tests -v</div>
+            <div class="csv-test-output">
+              <span>Ran 13 tests in 0.009s</span>
+              <strong>OK</strong>
+            </div>
+            <div class="csv-summary">
+              <div><strong>13/13</strong><small>TESTS PASSED</small></div>
+              <div><strong>0.009s</strong><small>RUN TIME</small></div>
+              <div><strong>3.14.10</strong><small>PYTHON</small></div>
+            </div>
+            <div class="csv-preview-footer">
+              <span>PYTHON UNITTEST</span><span>● ALL CHECKS PASSED</span>
+            </div>
+          </div>
+
+          <div class="project-info">
+            <div class="project-kicker">PYTHON CLI · WORKING DEMONSTRATION</div>
+            <h3>Python CSV Cleaner</h3>
+            <p>A command-line utility for cleaning CSV files before analysis or spreadsheet work. It detects common delimiters, normalizes whitespace, removes blank rows, handles duplicate records, repairs headers and supports optional JSON reports.</p>
+            <div class="project-tags">
+              <span>CSV cleanup</span>
+              <span>Python CLI</span>
+              <span>JSON reports</span>
+            </div>
+            <div class="csv-verification">Verified locally: 13 tests passed on Python 3.14.10 in 0.009 seconds.</div>
+            <a class="button button-primary" href="assets/python_csv_cleaner.zip" download>
+              Download Python CSV Cleaner (.zip) <span aria-hidden="true">↓</span>
+            </a>
+          </div>
+        </article>
+
         <div class="coming-grid">
-          <div class="coming-card"><span class="coming-number">NEXT / 01</span><b>Python CSV Cleaner</b><small>Portfolio demonstration in progress</small></div>
           <div class="coming-card"><span class="coming-number">NEXT / 02</span><b>Responsive Landing Page</b><small>Portfolio demonstration in progress</small></div>
         </div>
       </div>

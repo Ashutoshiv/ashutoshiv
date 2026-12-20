@@ -315,3 +315,110 @@ h2 { margin: 15px 0 0; font-size: clamp(31px, 3.5vw, 45px); line-height: 1.17; l
   .pricing-cta { align-items: stretch; flex-direction: column; }
   .pricing-cta .button { width: 100%; }
 }
+
+
+/* CSV Cleaner project showcase */
+.csv-project-card { margin-top: 14px; }
+.csv-preview {
+  align-self: center;
+  padding: 20px;
+  border: 1px solid rgba(158,230,194,.19);
+  border-radius: 12px;
+  background: linear-gradient(145deg, rgba(158,230,194,.07), rgba(255,255,255,.015) 55%), #171623;
+  box-shadow: 0 16px 42px rgba(0,0,0,.18);
+  color: #c8c4d5;
+  font: 9px var(--mono);
+}
+.csv-preview-top {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid var(--line);
+  color: #8f8aa1;
+  font-size: 8px;
+  letter-spacing: .3px;
+}
+.csv-window-dots { display: flex; gap: 5px; }
+.csv-window-dots i { width: 6px; height: 6px; border-radius: 50%; background: #e18eaa; }
+.csv-window-dots i:nth-child(2) { background: #e5c57f; }
+.csv-window-dots i:nth-child(3) { background: #8fd6b0; }
+.csv-pass {
+  margin-left: auto;
+  padding: 4px 7px;
+  border: 1px solid rgba(158,230,194,.25);
+  border-radius: 4px;
+  color: var(--green);
+  font-size: 8px;
+}
+.csv-command {
+  margin: 25px 0 17px;
+  color: #ddd8e9;
+  line-height: 1.8;
+  overflow-wrap: anywhere;
+}
+.csv-command > span { color: var(--green); margin-right: 5px; }
+.csv-test-output {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 12px 0;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  color: #a9a5ba;
+}
+.csv-test-output strong { color: var(--green); }
+.csv-summary {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 9px;
+  margin-top: 17px;
+}
+.csv-summary > div {
+  padding: 11px 8px;
+  border: 1px solid rgba(255,255,255,.08);
+  border-radius: 7px;
+  background: rgba(255,255,255,.025);
+}
+.csv-summary strong {
+  display: block;
+  color: #e8e2f1;
+  font-size: 18px;
+  letter-spacing: -.6px;
+}
+.csv-summary small {
+  display: block;
+  margin-top: 5px;
+  color: #858197;
+  font-size: 7px;
+  letter-spacing: .35px;
+}
+.csv-preview-footer {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 18px;
+  color: #77758d;
+  font-size: 7px;
+  letter-spacing: .5px;
+}
+.csv-preview-footer span:last-child { color: var(--green); }
+.csv-verification {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  margin: 13px 0 17px;
+  color: #a6dfbf;
+  font-size: 9px;
+  line-height: 1.7;
+}
+.csv-verification::before { content: "✓"; color: var(--green); font-weight: 800; }
+.coming-card:only-child { grid-column: 1 / -1; }
+
+@media (max-width: 650px) {
+  .csv-preview { padding: 15px; }
+  .csv-summary { gap: 6px; }
+  .csv-summary strong { font-size: 16px; }
+  .csv-summary small { font-size: 7px; letter-spacing: .15px; }
+}
