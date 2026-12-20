@@ -93,4 +93,49 @@
       window.location.href = mailto;
     });
   }
+
+  // Replace temporary project placeholders with completed demonstrations.
+  const demoGrid = document.querySelector(".coming-grid");
+  if (demoGrid) {
+    const demoStyles = document.createElement("link");
+    demoStyles.rel = "stylesheet";
+    demoStyles.href = "demos.css";
+    document.head.append(demoStyles);
+
+    demoGrid.className = "demo-showcase";
+    demoGrid.setAttribute("aria-label", "Portfolio project demonstrations");
+    demoGrid.innerHTML = `
+      <article class="demo-card">
+        <div class="demo-kicker">PYTHON · DATA CLEANUP</div>
+        <h3>Python CSV Cleaner</h3>
+        <p>A standard-library command-line tool that tidies CSV files, normalises headers, removes blank and exact duplicate rows, and produces a JSON summary. It refuses inconsistent-width rows instead of silently losing data.</p>
+        <div class="demo-meta">13 AUTOMATED TESTS · PYTHON 3.10+</div>
+        <div class="demo-actions">
+          <a href="python_csv_cleaner/">Open demo ↗</a>
+          <a href="assets/python_csv_cleaner.zip" download>Download source ↓</a>
+        </div>
+      </article>
+      <article class="demo-card">
+        <div class="demo-kicker">EXCEL · FEE MANAGEMENT</div>
+        <h3>Student Fee Tracker Pro</h3>
+        <p>A four-sheet workbook with a live dashboard, payment log, editable register, dropdown validation and formula-driven paid, balance and status fields.</p>
+        <div class="demo-meta">20 FICTIONAL STUDENTS · 2 DASHBOARD CHARTS</div>
+        <div class="demo-actions">
+          <a href="excel_tracker/README.md">View workbook formulas ↗</a>
+          <a href="assets/student_fee_management_tracker.csv" download>Download CSV sample ↓</a>
+        </div>
+      </article>
+      <article class="demo-card">
+        <div class="demo-kicker">WEB · COACHING CENTRE</div>
+        <h3>Aarohan Learning Studio</h3>
+        <p>A responsive concept website for a fictional Patna coaching centre, with programme information, a sample timetable, mobile navigation and an enquiry-form preview.</p>
+        <div class="demo-meta">RESPONSIVE STATIC SITE · FICTIONAL BRAND</div>
+        <div class="demo-actions">
+          <a href="coaching-centre-demo/">View website ↗</a>
+          <a href="assets/coaching-centre-demo.zip" download>Download source ↓</a>
+        </div>
+      </article>
+    `;
+  }
+
 })();

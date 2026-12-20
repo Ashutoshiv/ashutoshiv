@@ -25,6 +25,11 @@ jobs:
       - name: Check out repository
         uses: actions/checkout@v6
 
+      - name: Extract static demonstration sites
+        run: |
+          unzip -q assets/python_csv_cleaner.zip -d .
+          unzip -q assets/coaching-centre-demo.zip -d .
+
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
 
