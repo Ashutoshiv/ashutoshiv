@@ -121,7 +121,7 @@
         <p>A four-sheet workbook with a live dashboard, payment log, editable register, dropdown validation and formula-driven paid, balance and status fields.</p>
         <div class="demo-meta">20 FICTIONAL STUDENTS · 2 DASHBOARD CHARTS</div>
         <div class="demo-actions">
-          <a href="excel_tracker/README.md">View workbook formulas ↗</a>
+          <a href="https://github.com/Ashutoshiv/ashutoshiv/blob/main/excel_tracker/README.md" target="_blank" rel="noopener">View workbook formulas ↗</a>
           <a href="assets/student_fee_management_tracker.csv" download>Download CSV sample ↓</a>
         </div>
       </article>
