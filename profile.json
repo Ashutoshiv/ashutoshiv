@@ -1,0 +1,69 @@
+{
+  "username": "Ashutoshiv",
+  "name": "Sunny Kumar",
+  "accent": "#45D483",
+  "roles": [
+    "BCA student",
+    "Python & Linux",
+    "learning cybersecurity"
+  ],
+  "chips": [
+    "@Ashutoshiv",
+    "open to remote projects"
+  ],
+  "headlines": [
+    "Building practical tools with Python, Excel and Linux.",
+    "Learning cybersecurity through hands-on projects.",
+    "Turning small ideas into useful, documented software."
+  ],
+  "about": "I'm a BCA student focused on practical Python, Excel, Linux and basic web development. I build small tools, document what I learn, and explore cybersecurity and automation. This profile highlights hands-on experiments, open-source work and a freelance portfolio with real demonstrations.",
+  "now": "Building Enigm0 and strengthening my freelance portfolio.",
+  "links": [
+    {
+      "kind": "website",
+      "label": "Portfolio",
+      "handle": "ashutoshiv.github.io/ashutoshiv",
+      "url": "https://ashutoshiv.github.io/ashutoshiv/"
+    },
+    {
+      "kind": "email",
+      "label": "Email",
+      "handle": "ashutoshiv99@gmail.com",
+      "url": "mailto:ashutoshiv99@gmail.com"
+    },
+    {
+      "kind": "github",
+      "label": "GitHub",
+      "handle": "@Ashutoshiv",
+      "url": "https://github.com/Ashutoshiv"
+    }
+  ],
+  "work_subtitle": "Selected work \u00b7 built and learning in public",
+  "projects": [
+    {
+      "repo": "Enigm0",
+      "description": "A modular Python AI assistant in active development, exploring memory, APIs and automation.",
+      "language": "Python",
+      "language_color": "#3572A5",
+      "url": "https://github.com/Ashutoshiv/Enigm0"
+    },
+    {
+      "repo": "ashutoshiv",
+      "description": "Freelance portfolio with practical Python, Excel and responsive website demonstrations.",
+      "language": "HTML",
+      "language_color": "#e34c26",
+      "url": "https://ashutoshiv.github.io/ashutoshiv/"
+    }
+  ],
+  "tools": [
+    "py",
+    "linux",
+    "html",
+    "css",
+    "js",
+    "git",
+    "bash",
+    "mongodb",
+    "vscode"
+  ]
+}
