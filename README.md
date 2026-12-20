@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero.svg" width="100%" alt="Sunny Kumar. BCA student / Python &amp; Linux / learning cybersecurity.">
+  <img src="assets/hero.svg" width="100%" alt="Sunny Dev../ Python &amp; Linux / learning cybersecurity.">
 </p>
 
 <p align="center">
