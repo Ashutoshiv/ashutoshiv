@@ -1,4 +1,4 @@
-# Sunny Kumar — Digital Support Portfolio
+# Sunny Dev — Digital Support Portfolio
 
 A responsive portfolio for entry-level remote services in Excel and Google Sheets, Python basics, Linux assistance and basic web development.
 
